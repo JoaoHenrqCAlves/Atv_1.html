@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Q1
+        const preco = Number(prompt("Insira o preço do produto:"));
+        const preco_d = preco - preco * 0.15;
+        alert("O preço do produto com desconto é: " + preco_d);
+
+        // Q2
+        const N1 = Number(prompt("Insira o primeiro valor:"));
+        const N2 = Number(prompt("Insira o segundo valor:"));
+        const div = N1 / N2;
+        alert("A divisão dos dois valores é: " + div);
+
+        // Q3
+        const idade = Number(prompt("Insira sua idade:"));
+        const ano_dias = idade * 365;
+        alert("A quantidade de dias vividos é: " + ano_dias);
+
+        // Q4
+        const dias = Number(prompt("Insira a quantidade de dias:"));
+        let anos = parseInt(dias / 365);
+        let anosR = dias % 365;
+        let meses = parseInt(anosR / 30);
+        let diasR = anosR % 30;
+        alert("O tempo total convertido é de: " + anos + " ano(s), " + meses + " mes(es) e " + diasR + " dia(s)");
+
+        // Q5
+        const distancia = Number(prompt("Insira a distância em KM:"));
+        const litros = Number(prompt("Insira o combustível em L:"));
+        const media = distancia / litros;
+        alert("A média de consumo do combustível é: " + media + " KM/L");
+
+        // Q6
+        const valorT = Number(prompt("Insira o valor total:"));
+        const valorD = Number(prompt("Insira o valor com desconto:"));
+        const porcentagem = ((valorT - valorD) / valorT) * 100;
+        alert("A porcentagem de desconto do produto é: " + porcentagem + "%");
+
+        // Q7
+        const letraInput = String(prompt("Digite uma letra:"));
+        const letra = letraInput.toLowerCase();
+        switch (letra) {
+            case "a":
+            case "e":
+            case "i":
+            case "o":
+            case "u":
+                alert("A letra digitada é: Vogal");
+                break;
+            default:
+                if (letra >= "a" && letra <= "z") {
+                    alert("A letra digitada é: Consoante");
+                } else {
+                    alert("O caractere inserido é: Inválido");
+                }
+                break;
+        }
+
+        // Q8
+        let dia = Number(prompt("Informe o número do dia (1-7):"));
+        switch (dia) {
+            case 1: alert("O dia correspondente é: Domingo"); break;
+            case 2: alert("O dia correspondente é: Segunda-feira"); break;
+            case 3: alert("O dia correspondente é: Terça-feira"); break;
+            case 4: alert("O dia correspondente é: Quarta-feira"); break;
+            case 5: alert("O dia correspondente é: Quinta-feira"); break;
+            case 6: alert("O dia correspondente é: Sexta-feira"); break;
+            case 7: alert("O dia correspondente é: Sábado"); break;
+            default: alert("O número digitado é: Dia inválido");
+        }
+
+        // Q9
+        const mes = Number(prompt("Informe o número do mes (1-12):"));
+        switch (mes) {
+            case 1: alert("O mês selecionado é: Janeiro, com 31 dias"); break;
+            case 2: alert("O mês selecionado é: Fevereiro, com 28 dias"); break;
+            case 3: alert("O mês selecionado é: Março, com 31 dias"); break;
+            case 4: alert("O mês selecionado é: Abril, com 30 dias"); break;
+            case 5: alert("O mês selecionado é: Maio, com 31 dias "); break;
+            case 6: alert("O mês selecionado é: Junho, com 30 dias"); break;
+            case 7: alert("O mês selecionado é: Julho, com 31 dias"); break;
+            case 8: alert("O mês selecionado é: Agosto, com 31 dias"); break;
+            case 9: alert("O mês selecionado é: Setembro, com 30 dias"); break;
+            case 10: alert("O mês selecionado é: Outubro, com 31 dias (meu aniversário:] )"); break;
+            case 11: alert("O mês selecionado é: Novembro, com 30 dias"); break;
+            case 12: alert("O mês selecionado é: Dezembro, com 31 dias"); break;
+            default: alert("O número digitado é: Mês inválido");
+        }
+
+        // Q10
+        const num1 = Number(prompt("Insira o primeiro número:"));
+        const num2 = Number(prompt("Insira o segundo número:"));
+        if (num1 > num2) {
+            alert("O maior número encontrado é: " + num1);
+        } else if (num1 < num2) {
+            alert("O maior número encontrado é: " + num2);
+        } else {
+            alert("O valor de ambos os números é: Igual (" + num1 + ")");
+        }
+
+        // Q11
+        const valor = Number(prompt("Digite o número para verificar:"));
+        if (valor > 0) {
+            if (valor % 2 === 0){
+                alert("A classificação do número é: Positivo e par");
+            } else {
+                alert("A classificação do número é: Positivo e ímpar");
+            }
+        } else if (valor < 0) {
+            if (valor % 2 === 0) {
+                alert("A classificação do número é: Negativo e par");
+            } else {
+                alert("A classificação do número é: Negativo e ímpar");
+            }
+        } else {
+            alert("A classificação do número é: Zero");
+        }
+
+        // Q12
+        const ang1 = Number(prompt("Informe o ângulo 1:"));
+        const ang2 = Number(prompt("Informe o ângulo 2:"));
+        const ang3 = Number(prompt("Informe o ângulo 3:"));
+        const soma = ang1 + ang2 + ang3;
+        if (soma !== 180) {
+            alert("O resultado da validação é: Não forma um triângulo");
+        } else {
+            alert("O resultado da validação é: Triângulo válido");
+        }
+
+        // Q13
+        const a = Number(prompt("Insira o primeiro número:"));
+        const b = Number(prompt("Insira o segundo número:"));
+        if (a === 0 || b === 0) {
+            alert("A validação da operação é: Zero inválido");
+        } else if (a % b === 0 || b % a === 0) {
+            alert("A relação entre os valores é: São múltiplos");
+        } else {
+            alert("A relação entre os valores é: Não são múltiplos");
+        }
+
+        // Q14
+        const resultadoInput = String(prompt("Informe o resultado (Ganhou/Empatou/Perdeu):"));
+        const resultado = resultadoInput.toLowerCase();
+        switch (resultado) {
+            case "ganhou": alert("A pontuação total do time é: +3 pontos"); break;
+            case "empatou": alert("A pontuação total do time é: +1 ponto"); break;
+            case "perdeu": alert("A pontuação total do time é: 0 pontos"); break;
+            default: alert("O status inserido é: Inválido"); break;
+        }
+
+        // Q15
+        const nadador = Number(prompt("Insira a idade do nadador:"));
+        if (nadador < 5) {
+            alert("A categoria do atleta é: Sem categoria");
+        } else if (nadador >= 5 && nadador <= 7) {
+            alert("A categoria do atleta é: Infantil A");
+        } else if (nadador >= 8 && nadador <= 10) {
+            alert("A categoria do atleta é: Infantil B");
+        } else if (nadador >= 11 && nadador <= 13) {
+            alert("A categoria do atleta é: Juvenil A");
+        } else if (nadador >= 14 && nadador <= 17) {
+            alert("A categoria do atleta é: Juvenil B");
+        } else {
+            alert("A categoria do atleta é: Adulto");
+        }
+
+        // Q16
+        const angulo = Number(prompt("Digite a medida do ângulo:"));
+        if (angulo === 0 || angulo === 180) {
+            alert("A classificação geométrica é: Ângulo raso");
+        } else if (angulo > 0 && angulo < 90) {
+            alert("A classificação geométrica é: Ângulo agudo");
+        } else if (angulo === 90) {
+            alert("A classificação geométrica é: Ângulo reto");
+        } else if (angulo > 90 && angulo < 180) {
+            alert("A classificação geométrica é: Ângulo obtuso");
+        } else if (angulo > 180 && angulo < 360) {
+            alert("A classificação geométrica é: Ângulo côncavo");
+        } else if (angulo === 360) {
+            alert("A classificação geométrica é: Ângulo completo");
+        } else {
+            alert("A medida informada é: Ângulo inválido");
+        }
+    </script>
+</body>
+</html>
